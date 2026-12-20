@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+smakolyk.db
+.venv/
+.idea/
+.vscode/
